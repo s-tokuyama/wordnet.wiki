@@ -1,1 +1,2 @@
-Welcome to the wordnet wiki!
+本ページは、次のサイトにある類語データを活用する上でまとめた備忘録です。
+* [日本語ワードネット](https://bond-lab.github.io/wnja/)
